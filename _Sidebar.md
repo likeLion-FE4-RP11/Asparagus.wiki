@@ -15,17 +15,17 @@
       </a>
     </li>
     <li>
-      <a href="https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-30%EC%9D%BC">
+      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki">
         3월 10일
       </a>
     </li>
     <li>
-      <a href="https://github.com/likelion-js-project4/tving/wiki/1%EC%9B%94-31%EC%9D%BC">
+      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki">
         3월 13일
       </a>
     </li>
     <li>
-      <a href="https://github.com/likelion-js-project4/tving/wiki/2%EC%9B%94-1%EC%9D%BC">
+      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki">
         3월 14일
       </a>
     </li>
