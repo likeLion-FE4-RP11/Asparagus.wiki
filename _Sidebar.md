@@ -10,7 +10,7 @@
   <summary>😀데일리 스크럼</summary>
   <ul>
     <li>
-      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki">
+      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki/3%EC%9B%94-9%EC%9D%BC">
         3월 9일
       </a>
     </li>
