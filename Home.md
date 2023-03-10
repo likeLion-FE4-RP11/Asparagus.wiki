@@ -4,7 +4,7 @@ I's Gallary 프로젝트에 오신 것을 환영합니다 🤗
 
 ## I's Gallary 프로젝트의 구성원
 
-|[김진섭(seovee)](https://github.com/seovee)|[오승택(5wintaek)](https://github.com/5wintaek)|[최예송(to06109)](https://github.com/to06109)|[김진휘(kyuran6)](https://github.com/kyuran6)|[문나래(munnarae)](https://github.com/munnarae)|
+|[김진섭(seovee)](https://github.com/seovee)|[오승택(5wintaek)](https://github.com/5wintaek)|[최예송(to06109)](https://github.com/to06109)|[김진희(kyuran6)](https://github.com/kyuran6)|[문나래(munnarae)](https://github.com/munnarae)|
 |------|---|---|---|---|
 |||<img src="https://user-images.githubusercontent.com/69625013/215288901-df0a18e7-9553-4911-be9e-823df1cdbdd9.jpg" width="140">|||
 
