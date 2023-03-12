@@ -6,7 +6,7 @@ I's Gallary 프로젝트에 오신 것을 환영합니다 🤗
 
 |[김진섭(seovee)](https://github.com/seovee)|[오승택(5wintaek)](https://github.com/5wintaek)|[최예송(to06109)](https://github.com/to06109)|[김진희(kyuran6)](https://github.com/kyuran6)|[문나래(munnarae)](https://github.com/munnarae)|
 |------|---|---|---|---|
-|||<img src="https://user-images.githubusercontent.com/69625013/215288901-df0a18e7-9553-4911-be9e-823df1cdbdd9.jpg" width="140">|||
+|||<img src="https://user-images.githubusercontent.com/69625013/215288901-df0a18e7-9553-4911-be9e-823df1cdbdd9.jpg" width="140">||![KakaoTalk_20230312_112953266](https://user-images.githubusercontent.com/92195610/224520865-5c5b663a-0431-4365-92ee-630538a51f8e.jpg)|
 
 
 
