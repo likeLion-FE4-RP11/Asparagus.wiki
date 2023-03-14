@@ -40,7 +40,7 @@
       </a>
     </li>
     <li>
-      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki">
+      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki/Week2-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98">
         Week2
       </a>
     </li>
