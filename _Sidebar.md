@@ -86,7 +86,7 @@
 <h1>📚Ground Rule</h1>
 <ul>
   <li>
-    <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki">
+    <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98">
       git commit 컨벤션
     </a>
   </li>
