@@ -91,7 +91,7 @@
     </a>
   </li>
   <li>
-    <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki">
+    <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki/git-branch-%EC%A0%84%EB%9E%B5">
       git branch 전략
     </a>
   </li>
