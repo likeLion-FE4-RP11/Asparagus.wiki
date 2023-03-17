@@ -6,7 +6,7 @@ I's Gallary 프로젝트에 오신 것을 환영합니다 🤗
 
 |[김진섭 <br>(seovee)](https://github.com/seovee)|[오승택(5wintaek)](https://github.com/5wintaek)|[최예송(to06109)](https://github.com/to06109)|[김진희(kyuran6)](https://github.com/kyuran6)|[문나래(munnarae)](https://github.com/munnarae)|
 |------|---|---|---|---|
-|<img src="https://avatars.githubusercontent.com/u/18073169?v=4" width="140" height="140">|<img src="https://user-images.githubusercontent.com/109938280/225849971-ea8a252d-0210-4f79-a0cc-a20ba9db81db.jpeg" width="140" height="140">|<img src="https://user-images.githubusercontent.com/69625013/215288901-df0a18e7-9553-4911-be9e-823df1cdbdd9.jpg" width="140" height="140">|<img src="https://user-images.githubusercontent.com/119389578/224522581-36691cf0-286b-4128-adee-1ed37b3b4222.JPG" width="140" height="140">|<img src="https://user-images.githubusercontent.com/92195610/224521197-13956d69-3602-4347-afb2-dd1c2bec048d.jpg" width="140" height="140">|
+|<img src="https://avatars.githubusercontent.com/u/18073169?v=4" width="140" height="135">|<img src="https://user-images.githubusercontent.com/109938280/225849971-ea8a252d-0210-4f79-a0cc-a20ba9db81db.jpeg" width="140" height="135">|<img src="https://user-images.githubusercontent.com/69625013/215288901-df0a18e7-9553-4911-be9e-823df1cdbdd9.jpg" width="140" height="135">|<img src="https://user-images.githubusercontent.com/119389578/224522581-36691cf0-286b-4128-adee-1ed37b3b4222.JPG" width="140" height="135">|<img src="https://user-images.githubusercontent.com/92195610/224521197-13956d69-3602-4347-afb2-dd1c2bec048d.jpg" width="140" height="135">|
 
 
 
