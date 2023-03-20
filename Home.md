@@ -39,4 +39,4 @@ I's Gallary 프로젝트는 2023년 3월 9일 ~ 2023년 3월 29일까지의 기�
 ## 주간 스프린트 회고
 |week1|week2|week3|week4|
 |------|---|---|---|
-|[3월 6일 - 3월 10일](https://github.com/likeLion-FE4-RP11/Asparagus/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|3월 13일 - 3월 17일|3월 20일 - 3월 24일|3월 27일 - 3월 29일|
+|[3월 6일 - 3월 10일](https://github.com/likeLion-FE4-RP11/Asparagus/wiki/Week1-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)|[3월 13일 - 3월 17일]|3월 20일 - 3월 24일|3월 27일 - 3월 29일|
