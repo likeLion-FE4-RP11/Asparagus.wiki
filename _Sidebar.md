@@ -45,7 +45,7 @@
       </a>
     </li>
     <li>
-      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki">
+      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki/3%EC%9B%94-20%EC%9D%BC">
         3월 20일
       </a>
     </li>
