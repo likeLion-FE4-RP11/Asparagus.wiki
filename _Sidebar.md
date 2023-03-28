@@ -50,38 +50,33 @@
       </a>
     </li>
     <li>
-      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki">
+      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki/3%EC%9B%94-21%EC%9D%BC">
         3월 21일
       </a>
     </li>
     <li>
-      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki">
+      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki/3%EC%9B%94-22%EC%9D%BC">
         3월 22일
       </a>
     </li>
     <li>
-      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki">
+      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki/3%EC%9B%94-23%EC%9D%BC">
         3월 23일
       </a>
     </li>
     <li>
-      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki">
+      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki/3%EC%9B%94-24%EC%9D%BC">
         3월 24일
       </a>
     </li>
     <li>
-      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki">
+      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki/3%EC%9B%94-27%EC%9D%BC">
         3월 27일
       </a>
     </li>
     <li>
-      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki">
+      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki/3%EC%9B%94-28%EC%9D%BC">
         3월 28일
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/likeLion-FE4-RP11/Asparagus/wiki">
-        3월 29일
       </a>
     </li>
   </ul>
